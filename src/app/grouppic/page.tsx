@@ -18,7 +18,7 @@ export default function SimpleImageSection() {
       <div className="relative w-full max-w-7xl aspect-video rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
         
         <Image
-          src="/portf/grouppic.jpeg"
+          src="/portf/final.jpeg"
           alt="EGS Pillay Engineering College"
           fill
           className="object-cover transition-transform duration-700 hover:scale-105"

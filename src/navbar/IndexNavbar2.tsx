@@ -109,7 +109,7 @@ export default function SideNavbar() {
               onClick={closeMenu}
               className="hover:text-[#b684ff] transition"
             >
-              Our Story
+              About
             </Link>
           </li>
 

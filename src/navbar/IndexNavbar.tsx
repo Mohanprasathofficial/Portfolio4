@@ -151,8 +151,8 @@ export default function IndexNavbar() {
               </div>
             </div>
 
-            <a href="/infrastructure" className={linkStyle}>
-              INFRASTRUCTURE
+            <a href="/Experience" className={linkStyle} >
+             EXPERIENCE
               <span className="underline-anim"></span>
             </a>
 
